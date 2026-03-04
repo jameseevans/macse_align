@@ -1,4 +1,7 @@
 #!/usr/bin/env nextflow
+
+##### Script adapted from https://github.com/ranwez/MACSE_V2_PIPELINES/tree/master/MACSE_BARCODE to work with nextflow 2 #####
+
 nextflow.enable.dsl=2
 
 // ─── Parameters ───────────────────────────────────────────────────────────────
