@@ -1,6 +1,6 @@
 # macse_align
 
-A Nextflow DSL2 pipeline for codon-aware alignment of barcode sequences against a reference alignment using [MACSE](https://bioweb.supagro.inra.fr/macse/).
+A Nextflow DSL2 pipeline for codon-aware alignment of barcode sequences against a reference alignment using [MACSE](https://bioweb.supagro.inra.fr/macse/). Adapted from https://github.com/ranwez/MACSE_V2_PIPELINES/tree/master/MACSE_BARCODE.
 
 ---
 
