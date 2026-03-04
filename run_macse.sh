@@ -2,23 +2,23 @@
 #SBATCH --partition=long
 #SBATCH --output=macse_align.out
 #SBATCH --error=macse_align.err
-#SBATCH --mem=16G
+#SBATCH --mem=16G #Max memory
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=4 #Total available threads for all jobs
 #SBATCH --job-name=macse_align
-#SBATCH --mail-user=james.evans@nhm.ac.uk
+#SBATCH --mail-user=user@domain.etc.etc
 #SBATCH --mail-type=END,FAIL
 #SBATCH --no-requeue
 
 source activate macse
 
 # Path to Nextflow
-NXF=/mnt/apps/users/jevans/conda/envs/macse/bin/nextflow
+NXF=/path/to/nextflow      #You can check this whith which nextflow
 
 # Run MACSE pipeline with reporting
-$NXF run P_enrichAlignment.nf \
+$NXF run P_enrichAlignment_dsl2.nf \
     --refAlign barcode.fasta \
-    --seqToAlign ChinaCranes.fasta \
+    --seqToAlign input.fasta \
     --geneticCode 5 \
     --outPrefix barcodes_aligned \
     -with-report report.html \
