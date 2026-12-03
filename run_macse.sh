@@ -21,8 +21,10 @@ $NXF run P_enrichAlignment_dsl2.nf \
     --seqToAlign input.fasta \
     --geneticCode 5 \
     --outPrefix barcodes_aligned \
+    --chunkSize 2000 \
     -with-report report.html \
     -with-trace trace.txt \
     -with-timeline timeline.html \
     -with-dag flowchart.png \
+    -resume \
     -c nextflow.config
